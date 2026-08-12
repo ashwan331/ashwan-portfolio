@@ -1,0 +1,762 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of Thammanaveni Ashwan - Computer Science student specializing in Python and Data Analysis. Expected graduation 2028.">
+    <title>Thammanaveni Ashwan | Data Analyst & CS Portfolio</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <!-- Core Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-theme">
+    <!-- Background Glow Effects -->
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+
+    <!-- Navigation Header -->
+    <header class="header">
+        <div class="header-container">
+            <a href="#" class="logo">
+                <span class="logo-accent">&lt;</span>Ashwan<span class="logo-accent">/&gt;</span>
+            </a>
+            
+            <nav class="navbar" id="navbar">
+                <a href="#about" class="nav-link active">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#certifications" class="nav-link">Certificates</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+            
+            <div class="nav-actions">
+                <button class="theme-toggle" id="theme-toggle" aria-label="Toggle Theme">
+                    <i data-lucide="sun" class="sun-icon"></i>
+                    <i data-lucide="moon" class="moon-icon"></i>
+                </button>
+                
+                <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle Mobile Menu">
+                    <i data-lucide="menu" class="menu-icon"></i>
+                    <i data-lucide="x" class="close-icon"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <!-- Hero Section -->
+        <section class="section hero" id="home">
+            <div class="hero-content">
+                <div class="hero-tag" data-reveal="fade-down">
+                    <span class="pulse-dot"></span> Available for Internships
+                </div>
+                <h1 class="hero-title" data-reveal="fade-up">
+                    Hi, I'm <span class="gradient-text">Thammanaveni Ashwan</span>
+                </h1>
+                <h2 class="hero-subtitle" data-reveal="fade-up" data-reveal-delay="200">
+                    <span class="typewriter" id="typewriter"></span><span class="cursor">|</span>
+                </h2>
+                <p class="hero-desc" data-reveal="fade-up" data-reveal-delay="400">
+                    Computer Science student specializing in Python and Data Analysis. I love building data-driven applications, clean dashboards, and translating complex datasets into actionable visual insights.
+                </p>
+                
+                <div class="hero-actions" data-reveal="fade-up" data-reveal-delay="600">
+                    <a href="#projects" class="btn btn-primary">
+                        <span>View Work</span>
+                        <i data-lucide="arrow-right"></i>
+                    </a>
+                    <a href="#contact" class="btn btn-outline">
+                        <span>Contact Me</span>
+                        <i data-lucide="mail"></i>
+                    </a>
+                </div>
+                
+                <div class="social-links" data-reveal="fade-up" data-reveal-delay="800">
+                    <a href="https://github.com/ashwan331" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="GitHub">
+                        <i data-lucide="github"></i>
+                    </a>
+                    <a href="mailto:ashwanyadav6612@gmail.com" class="social-icon-btn" aria-label="Email">
+                        <i data-lucide="mail"></i>
+                    </a>
+                    <a href="tel:9559558678" class="social-icon-btn" aria-label="Phone">
+                        <i data-lucide="phone"></i>
+                    </a>
+                    <span class="location-badge">
+                        <i data-lucide="map-pin"></i>
+                        <span>Hyderabad, Telangana</span>
+                    </span>
+                </div>
+            </div>
+            
+            <div class="hero-visual" data-reveal="fade-left">
+                <!-- Premium Abstract Data Visualization Graphic -->
+                <div class="visual-box">
+                    <div class="visual-header">
+                        <span class="dot red"></span>
+                        <span class="dot yellow"></span>
+                        <span class="dot green"></span>
+                        <span class="visual-title">data_analysis.py</span>
+                    </div>
+                    <div class="visual-body">
+                        <div class="code-line"><span class="c-keyword">import</span> pandas <span class="c-keyword">as</span> pd</div>
+                        <div class="code-line"><span class="c-keyword">import</span> numpy <span class="c-keyword">as</span> np</div>
+                        <div class="code-line"><span class="c-keyword">import</span> power_bi</div>
+                        <div class="code-line">&nbsp;</div>
+                        <div class="code-line"><span class="c-comment"># Loading student & project data</span></div>
+                        <div class="code-line">portfolio = {</div>
+                        <div class="code-line">&nbsp;&nbsp;&nbsp;&nbsp;<span class="c-string">"name"</span>: <span class="c-string">"T. Ashwan"</span>,</div>
+                        <div class="code-line">&nbsp;&nbsp;&nbsp;&nbsp;<span class="c-string">"major"</span>: <span class="c-string">"Computer Science"</span>,</div>
+                        <div class="code-line">&nbsp;&nbsp;&nbsp;&nbsp;<span class="c-string">"skills"</span>: [<span class="c-string">"Python"</span>, <span class="c-string">"SQL"</span>, <span class="c-string">"Pandas"</span>, <span class="c-string">"Power BI"</span>],</div>
+                        <div class="code-line">&nbsp;&nbsp;&nbsp;&nbsp;<span class="c-number">9.05</span>: <span class="c-string">"GPA"</span></div>
+                        <div class="code-line">}</div>
+                        <div class="code-line">&nbsp;</div>
+                        <div class="code-line"><span class="c-keyword">print</span>(<span class="c-string">"Ready to create impact!"</span>)</div>
+                    </div>
+                    <!-- Minimalistic dashboard widget inside the visual box -->
+                    <div class="mini-widget">
+                        <div class="widget-details">
+                            <span class="widget-label">Target Completion</span>
+                            <span class="widget-val">96.9% score</span>
+                        </div>
+                        <div class="progress-bar-container">
+                            <div class="progress-bar-fill" style="width: 96.9%;"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About & Education Section -->
+        <section class="section about" id="about">
+            <div class="container">
+                <div class="section-header" data-reveal="fade-up">
+                    <h2 class="section-title">About & Education</h2>
+                    <p class="section-subtitle">My academic foundations and learning journey in technology.</p>
+                </div>
+                
+                <div class="about-grid">
+                    <div class="about-card intro-card" data-reveal="fade-right">
+                        <div class="card-icon">
+                            <i data-lucide="user"></i>
+                        </div>
+                        <h3>Who I Am</h3>
+                        <p>
+                            I am a highly motivated Computer Science Engineering student studying at <strong>Marri Laxman Reddy Institute of Technology and Management</strong>. 
+                        </p>
+                        <p>
+                            With a solid academic standing (9.05 CGPA) and strong background in mathematics and physics (96.9% Intermediate score), I approach software engineering and data analytics with analytical rigor. I focus on using tools like Python, SQL, Pandas, and Power BI to parse complex data structures and compile intuitive summaries.
+                        </p>
+                        <div class="about-metrics">
+                            <div class="metric">
+                                <span class="metric-num">9.05</span>
+                                <span class="metric-label">B.Tech CGPA</span>
+                            </div>
+                            <div class="metric">
+                                <span class="metric-num">96.9%</span>
+                                <span class="metric-label">Intermediate Score</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="about-card timeline-card" data-reveal="fade-left">
+                        <h3>Education Timeline</h3>
+                        
+                        <div class="timeline">
+                            <div class="timeline-item">
+                                <div class="timeline-dot"></div>
+                                <div class="timeline-date">2024 - 2028 (Expected)</div>
+                                <h4 class="timeline-title">B.Tech in Computer Science Engineering</h4>
+                                <p class="timeline-org">Marri Laxman Reddy Institute of Technology and Management</p>
+                                <p class="timeline-details">Acquiring fundamentals of computing, data structures, algorithms, databases, and software design. Maintaining an excellent CGPA of 9.05.</p>
+                            </div>
+                            
+                            <div class="timeline-item">
+                                <div class="timeline-dot"></div>
+                                <div class="timeline-date">Completed 2024</div>
+                                <h4 class="timeline-title">Intermediate (MPC)</h4>
+                                <p class="timeline-org">Alphores Junior College</p>
+                                <p class="timeline-details">Focused on Mathematics, Physics, and Chemistry. Graduated with an outstanding score of 96.9%.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section class="section skills" id="skills">
+            <div class="container">
+                <div class="section-header" data-reveal="fade-up">
+                    <h2 class="section-title">Technical Expertise</h2>
+                    <p class="section-subtitle">The tools, languages, and frameworks I use to solve problems.</p>
+                </div>
+                
+                <div class="skills-grid">
+                    <!-- Languages -->
+                    <div class="skills-card" data-reveal="fade-up" data-reveal-delay="100">
+                        <div class="skills-card-header">
+                            <i data-lucide="code-2" class="skills-icon languages-icon"></i>
+                            <h3>Languages</h3>
+                        </div>
+                        <ul class="skills-list">
+                            <li>
+                                <div class="skill-name-row">
+                                    <span>Python</span>
+                                    <span class="skill-percentage">Advanced</span>
+                                </div>
+                                <div class="skill-bar"><div class="skill-bar-fill fill-python"></div></div>
+                            </li>
+                            <li>
+                                <div class="skill-name-row">
+                                    <span>SQL</span>
+                                    <span class="skill-percentage">Intermediate</span>
+                                </div>
+                                <div class="skill-bar"><div class="skill-bar-fill fill-sql"></div></div>
+                            </li>
+                            <li>
+                                <div class="skill-name-row">
+                                    <span>Java</span>
+                                    <span class="skill-percentage">Basic / Intermediate</span>
+                                </div>
+                                <div class="skill-bar"><div class="skill-bar-fill fill-java"></div></div>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Data Science & Visualization -->
+                    <div class="skills-card" data-reveal="fade-up" data-reveal-delay="200">
+                        <div class="skills-card-header">
+                            <i data-lucide="bar-chart-3" class="skills-icon data-icon"></i>
+                            <h3>Data Analysis & Viz</h3>
+                        </div>
+                        <ul class="skills-list">
+                            <li>
+                                <div class="skill-name-row">
+                                    <span>Pandas & NumPy</span>
+                                    <span class="skill-percentage">Advanced</span>
+                                </div>
+                                <div class="skill-bar"><div class="skill-bar-fill fill-pandas"></div></div>
+                            </li>
+                            <li>
+                                <div class="skill-name-row">
+                                    <span>Power BI</span>
+                                    <span class="skill-percentage">Advanced</span>
+                                </div>
+                                <div class="skill-bar"><div class="skill-bar-fill fill-powerbi"></div></div>
+                            </li>
+                            <li>
+                                <div class="skill-name-row">
+                                    <span>Excel Analysis</span>
+                                    <span class="skill-percentage">Intermediate</span>
+                                </div>
+                                <div class="skill-bar"><div class="skill-bar-fill fill-excel"></div></div>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Tools & Web Technologies -->
+                    <div class="skills-card" data-reveal="fade-up" data-reveal-delay="300">
+                        <div class="skills-card-header">
+                            <i data-lucide="wrench" class="skills-icon tools-icon"></i>
+                            <h3>Web & Tools</h3>
+                        </div>
+                        <ul class="skills-list">
+                            <li>
+                                <div class="skill-name-row">
+                                    <span>HTML5 & CSS3</span>
+                                    <span class="skill-percentage">Intermediate</span>
+                                </div>
+                                <div class="skill-bar"><div class="skill-bar-fill fill-web"></div></div>
+                            </li>
+                            <li>
+                                <div class="skill-name-row">
+                                    <span>GitHub & Git</span>
+                                    <span class="skill-percentage">Intermediate</span>
+                                </div>
+                                <div class="skill-bar"><div class="skill-bar-fill fill-github"></div></div>
+                            </li>
+                            <li>
+                                <div class="skill-name-row">
+                                    <span>VS Code & Environment Setup</span>
+                                    <span class="skill-percentage">Advanced</span>
+                                </div>
+                                <div class="skill-bar"><div class="skill-bar-fill fill-vscode"></div></div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certifications Section -->
+        <section class="section certifications" id="certifications">
+            <div class="container">
+                <div class="section-header" data-reveal="fade-up">
+                    <h2 class="section-title">Professional Credentials</h2>
+                    <p class="section-subtitle">Industry certifications and virtual internships I have completed.</p>
+                </div>
+                
+                <div class="certifications-grid">
+                    <!-- Cert 1: Oracle Agentic AI -->
+                    <div class="cert-card" data-reveal="fade-up">
+                        <div class="cert-badge">
+                            <i data-lucide="award"></i>
+                        </div>
+                        <div class="cert-content">
+                            <span class="cert-date">August 2026</span>
+                            <h3 class="cert-title">Oracle Certified Foundations Associate</h3>
+                            <p class="cert-authority">Oracle University</p>
+                            <div class="cert-spec">Agentic AI Certified Foundations Associate</div>
+                            <div class="cert-footer-info">
+                                <span class="cert-id">Credential ID: 330497149AAI26OFA</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Cert 2: EduSkills Python Fullstack -->
+                    <div class="cert-card" data-reveal="fade-up" data-reveal-delay="100">
+                        <div class="cert-badge">
+                            <i data-lucide="award"></i>
+                        </div>
+                        <div class="cert-content">
+                            <span class="cert-date">Jan - Mar 2026</span>
+                            <h3 class="cert-title">Python Fullstack Developer Virtual Internship</h3>
+                            <p class="cert-authority">EduSkills Academy & AICTE Ministry of Education</p>
+                            <div class="cert-spec">Grade: O (Outstanding) | 10-Week Virtual Internship</div>
+                            <div class="cert-footer-info">
+                                <span class="cert-id">Credential ID: 41dc98796c7e0966f397</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Cert 3: Simplilearn Java -->
+                    <div class="cert-card" data-reveal="fade-up" data-reveal-delay="200">
+                        <div class="cert-badge">
+                            <i data-lucide="award"></i>
+                        </div>
+                        <div class="cert-content">
+                            <span class="cert-date">April 2026</span>
+                            <h3 class="cert-title">Java Programming for Beginners</h3>
+                            <p class="cert-authority">Simplilearn SkillUp</p>
+                            <div class="cert-spec">Foundational Object-Oriented Java Training</div>
+                            <div class="cert-footer-info">
+                                <span class="cert-id">Certificate Code: 10092944</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Cert 4: Internshala Python -->
+                    <div class="cert-card" data-reveal="fade-up" data-reveal-delay="300">
+                        <div class="cert-badge">
+                            <i data-lucide="award"></i>
+                        </div>
+                        <div class="cert-content">
+                            <span class="cert-date">April 2025</span>
+                            <h3 class="cert-title">Programming with Python</h3>
+                            <p class="cert-authority">Internshala Trainings</p>
+                            <div class="cert-spec">6-week training covering OOP, SQLite, GUI development with PyQt, & AI integration</div>
+                            <div class="cert-footer-info">
+                                <span class="cert-id">Certificate ID: 9fy5tlp7pkc</span>
+                                <a href="https://trainings.internshala.com/verify_certificate" target="_blank" rel="noopener noreferrer" class="cert-verify-link">
+                                    <span>Verify</span>
+                                    <i data-lucide="external-link"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section class="section projects" id="projects">
+            <div class="container">
+                <div class="section-header" data-reveal="fade-up">
+                    <h2 class="section-title">Selected Projects</h2>
+                    <p class="section-subtitle">Real-world data challenges and full-stack systems I have built.</p>
+                </div>
+                
+                <!-- Filter Buttons -->
+                <div class="project-filters" data-reveal="fade-up">
+                    <button class="filter-btn active" data-filter="all">All Projects</button>
+                    <button class="filter-btn" data-filter="data-science">Data Science & ML</button>
+                    <button class="filter-btn" data-filter="web-dev">Full Stack & Web</button>
+                </div>
+                
+                <div class="projects-grid">
+                    <!-- Project 1: AA_GROW -->
+                    <div class="project-card" data-category="web-dev" data-reveal="fade-up">
+                        <div class="project-header">
+                            <div class="project-tags">
+                                <span class="tag">TypeScript</span>
+                                <span class="tag">AI</span>
+                                <span class="tag">React</span>
+                            </div>
+                            <h3 class="project-title">AA_GROW (AI Agriculture Assistant)</h3>
+                        </div>
+                        
+                        <div class="project-body">
+                            <p class="project-desc">
+                                AI-powered agricultural monitoring assistant. Analyzes environmental datasets to predict crop growth cycles, manage soil health metrics, and optimize farming yields.
+                            </p>
+                            
+                            <!-- Premium visual preview: Crop Growth Monitor Widget -->
+                            <div class="project-viz-preview">
+                                <div class="crop-widget card-glow">
+                                    <div class="widget-header">
+                                        <span>Crop Monitor: Wheat</span>
+                                        <span class="status-badge active">Healthy</span>
+                                    </div>
+                                    <div class="metric-row">
+                                        <div class="metric-col">
+                                            <span class="m-val">84%</span>
+                                            <span class="m-lbl">Growth</span>
+                                        </div>
+                                        <div class="metric-col">
+                                            <span class="m-val">24°C</span>
+                                            <span class="m-lbl">Temp</span>
+                                        </div>
+                                        <div class="metric-col">
+                                            <span class="m-val">65%</span>
+                                            <span class="m-lbl">Moisture</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <ul class="project-bullets">
+                                <li>Implemented machine learning modules to forecast growth stages based on weather patterns.</li>
+                                <li>Designed responsive visual components using TypeScript and React.</li>
+                                <li>Structured automated advice workflows for micro-nutrient deployment.</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="project-footer">
+                            <a href="https://github.com/ashwan331/AA_GROW" target="_blank" rel="noopener noreferrer" class="project-link">
+                                <i data-lucide="github"></i>
+                                <span>Code Base</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Project 2: Cloud Analytics Dashboard -->
+                    <div class="project-card" data-category="web-dev" data-reveal="fade-up" data-reveal-delay="100">
+                        <div class="project-header">
+                            <div class="project-tags">
+                                <span class="tag">React</span>
+                                <span class="tag">Flask</span>
+                                <span class="tag">MySQL</span>
+                                <span class="tag">Chart.js</span>
+                            </div>
+                            <h3 class="project-title">Cloud Analytics Dashboard</h3>
+                        </div>
+                        
+                        <div class="project-body">
+                            <p class="project-desc">
+                                Full-stack business intelligence portal that retrieves organization sales records from a MySQL database through a Flask REST API and displays KPI summaries.
+                            </p>
+                            
+                            <!-- Premium visual preview: CSS Mock-up Dashboard -->
+                            <div class="project-viz-preview">
+                                <div class="db-grid">
+                                    <div class="db-widget card-glow">
+                                        <span class="db-widget-title">Revenue</span>
+                                        <span class="db-widget-val">$48.2k <span class="trend-up"><i data-lucide="arrow-up-right"></i> 14%</span></span>
+                                    </div>
+                                    <div class="db-graph-container card-glow">
+                                        <div class="line-graph-mock">
+                                            <svg viewBox="0 0 200 50" class="sparkline">
+                                                <path d="M0,40 L30,20 L60,35 L90,10 L120,25 L150,5 L180,30 L200,8" fill="none" stroke="var(--primary)" stroke-width="2" stroke-linecap="round"/>
+                                            </svg>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <ul class="project-bullets">
+                                <li>Built modular React dashboard components to render real-time database inputs.</li>
+                                <li>Implemented secure RESTful API endpoints using Flask and Flask-CORS.</li>
+                                <li>Mapped dynamic database queries to charts and custom performance metrics.</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="project-footer">
+                            <a href="https://github.com/ashwan331/cloud-analytics-dashboard" target="_blank" rel="noopener noreferrer" class="project-link">
+                                <i data-lucide="github"></i>
+                                <span>Code Base</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Project 3: Netflix Data Analysis -->
+                    <div class="project-card" data-category="data-science" data-reveal="fade-up" data-reveal-delay="200">
+                        <div class="project-header">
+                            <div class="project-tags">
+                                <span class="tag">Python</span>
+                                <span class="tag">SQL</span>
+                                <span class="tag">Matplotlib</span>
+                                <span class="tag">Pandas</span>
+                            </div>
+                            <h3 class="project-title">Netflix Data Cleaning & Analysis</h3>
+                        </div>
+                        
+                        <div class="project-body">
+                            <p class="project-desc">
+                                Comprehensive Netflix data cleansing pipeline. Implements advanced SQL queries to analyze content distributions and Matplotlib/Seaborn to plot content growth.
+                            </p>
+                            
+                            <!-- Premium visual preview: Netflix Content Split Chart -->
+                            <div class="project-viz-preview">
+                                <div class="netflix-chart card-glow">
+                                    <span class="chart-title">Content Split (Movies vs TV)</span>
+                                    <div class="double-bar">
+                                        <div class="bar-part fill-red" style="width: 69%;" title="Movies: 69%"></div>
+                                        <div class="bar-part fill-grey" style="width: 31%;" title="TV Shows: 31%"></div>
+                                    </div>
+                                    <div class="legend-row">
+                                        <span><span class="dot red"></span> Movies (69%)</span>
+                                        <span><span class="dot grey"></span> TV Shows (31%)</span>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <ul class="project-bullets">
+                                <li>Cleaned raw CSV data, resolving null values, duplicates, and standardized column formats.</li>
+                                <li>Engineered SQL metrics evaluating content volume, top-producing countries, and ratings.</li>
+                                <li>Plotted temporal visualizations displaying content growth trends and geographic clusters.</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="project-footer">
+                            <a href="https://github.com/ashwan331/netflix-data-cleaning-project" target="_blank" rel="noopener noreferrer" class="project-link">
+                                <i data-lucide="github"></i>
+                                <span>Code Base</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Project 4: Customer Churn Prediction -->
+                    <div class="project-card" data-category="data-science" data-reveal="fade-up" data-reveal-delay="300">
+                        <div class="project-header">
+                            <div class="project-tags">
+                                <span class="tag">Python</span>
+                                <span class="tag">Flask</span>
+                                <span class="tag">Scikit-Learn</span>
+                                <span class="tag">MySQL</span>
+                            </div>
+                            <h3 class="project-title">Customer Churn Prediction App</h3>
+                        </div>
+                        
+                        <div class="project-body">
+                            <p class="project-desc">
+                                Full-stack machine learning web application. Leverages a Decision Tree Classifier to evaluate customer risk factors and churn probabilities, saving query logs to MySQL.
+                            </p>
+                            
+                            <!-- Premium visual preview: Churn Risk Gauge Widget -->
+                            <div class="project-viz-preview">
+                                <div class="churn-widget card-glow">
+                                    <div class="gauge-header">
+                                        <span>Churn Risk Profile</span>
+                                        <span class="risk-level text-green">Low</span>
+                                    </div>
+                                    <div class="gauge-bar-container">
+                                        <div class="gauge-fill fill-green" style="width: 22%;"></div>
+                                    </div>
+                                    <div class="gauge-details">
+                                        <span>Churn Prob: 22%</span>
+                                        <span>Confidence: 94%</span>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <ul class="project-bullets">
+                                <li>Trained a Decision Tree Classifier with Scikit-learn to classify user attrition risk.</li>
+                                <li>Integrated model predictions with a Flask backend web API.</li>
+                                <li>Persisted operational telemetry and logs inside a MySQL relational schema.</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="project-footer">
+                            <a href="https://github.com/ashwan331/customer-churn-project" target="_blank" rel="noopener noreferrer" class="project-link">
+                                <i data-lucide="github"></i>
+                                <span>Code Base</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Project 5: Datapulse -->
+                    <div class="project-card" data-category="web-dev" data-reveal="fade-up" data-reveal-delay="400">
+                        <div class="project-header">
+                            <div class="project-tags">
+                                <span class="tag">Python</span>
+                                <span class="tag">Flask</span>
+                                <span class="tag">Pandas</span>
+                                <span class="tag">Reporting</span>
+                            </div>
+                            <h3 class="project-title">Datapulse (Sales Portal)</h3>
+                        </div>
+                        
+                        <div class="project-body">
+                            <p class="project-desc">
+                                Flask sales reporting and inventory analytics portal. Automates transactional CSV parsing and compiles downloadable reports for sales tracking.
+                            </p>
+                            
+                            <!-- Premium visual preview: Datapulse Sales Tracker Widget -->
+                            <div class="project-viz-preview">
+                                <div class="datapulse-widget card-glow">
+                                    <span class="widget-title">Monthly Sales Target</span>
+                                    <div class="progress-bar-row">
+                                        <div class="progress-track"><div class="progress-fill fill-purple" style="width: 78%;"></div></div>
+                                        <span class="progress-pct">78%</span>
+                                    </div>
+                                    <div class="reports-generated">
+                                        <i data-lucide="file-text"></i>
+                                        <span>Generated sales_report.xlsx</span>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <ul class="project-bullets">
+                                <li>Developed automated routines parsing multi-sheet Excel workbooks and sales metrics.</li>
+                                <li>Created download hooks yielding formatted PDF and Excel analytics summaries.</li>
+                                <li>Structured relational tables handling user uploads and transaction validation.</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="project-footer">
+                            <a href="https://github.com/ashwan331/datapulse" target="_blank" rel="noopener noreferrer" class="project-link">
+                                <i data-lucide="github"></i>
+                                <span>Code Base</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="section contact" id="contact">
+            <div class="container">
+                <div class="section-header" data-reveal="fade-up">
+                    <h2 class="section-title">Get In Touch</h2>
+                    <p class="section-subtitle">Let's discuss internship opportunities, collaborations, or project questions.</p>
+                </div>
+                
+                <div class="contact-grid">
+                    <!-- Info Panel -->
+                    <div class="contact-info" data-reveal="fade-right">
+                        <div class="contact-info-card">
+                            <h3>Contact Information</h3>
+                            <p>Feel free to reach out. I am open to technical feedback, questions, or internship offers.</p>
+                            
+                            <div class="contact-methods">
+                                <a href="mailto:ashwanyadav6612@gmail.com" class="method-item">
+                                    <div class="method-icon">
+                                        <i data-lucide="mail"></i>
+                                    </div>
+                                    <div class="method-details">
+                                        <span class="method-label">Email Me</span>
+                                        <span class="method-value">ashwanyadav6612@gmail.com</span>
+                                    </div>
+                                </a>
+                                
+                                <a href="tel:9559558678" class="method-item">
+                                    <div class="method-icon">
+                                        <i data-lucide="phone"></i>
+                                    </div>
+                                    <div class="method-details">
+                                        <span class="method-label">Call Me</span>
+                                        <span class="method-value">+91 95595 58678</span>
+                                    </div>
+                                </a>
+                                
+                                <div class="method-item">
+                                    <div class="method-icon">
+                                        <i data-lucide="map-pin"></i>
+                                    </div>
+                                    <div class="method-details">
+                                        <span class="method-label">Location</span>
+                                        <span class="method-value">Hyderabad, Telangana, India</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Form Panel -->
+                    <div class="contact-form-container" data-reveal="fade-left">
+                        <form class="contact-form" id="contact-form">
+                            <div class="form-group">
+                                <label for="name">Your Name</label>
+                                <div class="input-wrapper">
+                                    <i data-lucide="user" class="input-icon"></i>
+                                    <input type="text" id="name" name="name" required placeholder="John Doe">
+                                </div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="email">Email Address</label>
+                                <div class="input-wrapper">
+                                    <i data-lucide="mail" class="input-icon"></i>
+                                    <input type="email" id="email" name="email" required placeholder="john@example.com">
+                                </div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="message">Your Message</label>
+                                <div class="input-wrapper">
+                                    <i data-lucide="message-square" class="input-icon textarea-icon"></i>
+                                    <textarea id="message" name="message" required rows="5" placeholder="How can I help you?"></textarea>
+                                </div>
+                            </div>
+                            
+                            <button type="submit" class="btn btn-primary btn-block" id="form-submit-btn">
+                                <span>Send Message</span>
+                                <i data-lucide="send"></i>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer-section">
+        <div class="container footer-container">
+            <p class="copyright">&copy; <span id="current-year">2026</span> Thammanaveni Ashwan. All rights reserved.</p>
+            <div class="footer-socials">
+                <a href="https://github.com/ashwan331" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i data-lucide="github"></i></a>
+                <a href="mailto:ashwanyadav6612@gmail.com" aria-label="Email"><i data-lucide="mail"></i></a>
+                <a href="tel:9559558678" aria-label="Phone"><i data-lucide="phone"></i></a>
+            </div>
+            <button class="back-to-top" id="back-to-top" aria-label="Back to Top">
+                <i data-lucide="arrow-up"></i>
+            </button>
+        </div>
+    </footer>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast">
+        <div class="toast-content">
+            <i data-lucide="check-circle" class="toast-success-icon"></i>
+            <div class="toast-message">
+                <span class="toast-title">Success!</span>
+                <span class="toast-desc">Your message has been sent.</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Core Script -->
+    <script src="script.js"></script>
+</body>
+</html>
